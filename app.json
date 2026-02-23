@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "viwerDnp Mobile",
+    "slug": "viwerdnp-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0d0d14"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.viwerdnp.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Transmisión de cámara a Church OBS",
+        "NSMicrophoneUsageDescription": "Audio en vivo a Church OBS",
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        }
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#0d0d14"
+      },
+      "package": "com.viwerdnp.mobile",
+      "minSdkVersion": 24,
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "MODIFY_AUDIO_SETTINGS"
+      ]
+    },
+    "plugins": [
+      "react-native-webrtc",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Transmisión de cámara a Church OBS",
+          "microphonePermission": "Audio en vivo a Church OBS"
+        }
+      ]
+    ],
+    "scheme": "viwerdnp"
+  }
+}
